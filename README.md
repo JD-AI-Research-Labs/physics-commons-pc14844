@@ -1,6 +1,6 @@
 # Thermal FK-Ising scaling limits by local pair subtraction
 
-**Proposed partial solution of [Physics Commons PC-14844](https://openrsi.foundation/openrsi-physics/#commons/p/PC-14844).** We obtain the joint limiting law of all colored FK crossings and boundary loops in the plane and in free and plus squares. The torus result is a reduction to critical data. This addresses the FK part of [PC-6884](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6884).
+**Proposed solution of [Physics Commons PC-14844](https://openrsi.foundation/openrsi-physics/#commons/p/PC-14844) for expert review.** We obtain the joint limiting law of all colored FK crossings and boundary loops in the plane and in free, plus and periodic squares. This addresses the FK part of [PC-6884](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6884).
 
 ## Result
 
@@ -15,11 +15,13 @@ with fixed $\lambda\ne0$. Use Edwards–Sokal bonds of probability $1-e^{-2\beta
 | Free square | Convergence in both descriptions. |
 | Fixed plus square | Convergence in both descriptions, including the geometric contour convention with independent tangential rim bonds. |
 | Plane restricted to the square | Convergence in both descriptions for either pure state or fixed mixture weights, including clipping after forming the contours. |
-| Periodic square | Every critical subsequence with convergent joint crossing and loop tests as specified below determines the full thermal family of that subsequence. Critical uniqueness of these torus data remains open here. |
+| Periodic square | Convergence in both descriptions on the flat torus, with winding loops and their signs. |
 
-The argument is quantitative at the level of test probabilities. On a bounded square the limiting probabilities of finite generic crossing and loop word tests are real analytic in $\lambda$. The result concerns a single model at each parameter. We do not construct a coupling simultaneously over all temperatures.
+The argument is quantitative at the level of test probabilities. On a finite square, including the periodic case, the limiting probabilities of finite generic crossing and loop word tests are real analytic in $\lambda$. The result concerns a single model at each parameter. We do not construct a coupling simultaneously over all temperatures.
 
 The proof uses [Kemppainen and Smirnov, Theorem 1.1](https://arxiv.org/abs/1609.08527) as a critical loop convergence input and the response theorem of our [PC-14850 research manuscript](https://github.com/JD-AI-Research-Labs/physics-commons-pc14850/tree/bcbcd6b24d36833021dd498dfffb0588d3d957cb). For the additional geometric rim convention it uses the local boundary arguments of [Pei, §5](https://hexagonmath.org/pdf/2612.06859v1#page=11). We treat these preprint and manuscript inputs as mathematical assumptions subject to review. The disputed whole-plane result for general $q$ discussed in Pei is not used.
+
+For the periodic case we prove the critical input as well. A noisy observation of the spin field transfers local FK data to a planar model. This uses [Huang and Xia](https://arxiv.org/abs/2612.27205), [Bayraktaroglu and Izyurov](https://arxiv.org/abs/2506.11324) and the planar critical matching lemma in [our companion PC-14845 manuscript](https://github.com/JD-AI-Research-Labs/physics-commons-pc14845/blob/47c806621f3b154caae9a94ebdf5ddcdafdd1548/critical.md). That lemma uses no periodic FK conclusion. To reconstruct the missing identifications we use [Izyurov's multiple-interface theorem](https://arxiv.org/abs/2003.08735) on three planar regions, then apply an explicit torus weight. These additional mathematical inputs are likewise subject to review.
 
 ## Why normalization matters
 
@@ -33,8 +35,9 @@ A direct normalized exponential tilt of the entire critical bond sum has a logar
 4. [Square geometry](loops.md) proves tightness, extends the series to cyclic visit records and recovers the colored curves.
 5. [Plus rim](rim.md) treats the literal geometric components before boundary identification as well as the usual wired convention.
 6. [Plane](plane.md) uses a comparison uniform in the mesh and then restricts the limit to the observation window.
-7. [Research record](log.md) gives the source checks, development and audit.
-
-For the periodic reduction use (13) on the torus for bounded functions of finite cluster records and marked cyclic visit words from generic interior tiles, jointly with the auxiliary uncolored crossings in charts. These hypotheses concern criticality only. The estimates use holes inside flat charts and require no planar embedding of the whole graph. In particular the density argument works with every exterior partition. The compactness and word arguments extend verbatim with small tiles in charts. An exterior portion of each recorded loop identifies the adjacent cluster even for a winding loop. Reconstruct in the flat distance, joining nearby consecutive representatives by shortest segments. Thus uniqueness of those critical data implies thermal uniqueness for both descriptions. We have no unconditional proof of that input on a torus.
+7. [Open chart](chart.md) proves convergence of oriented critical FK subarcs in an open fundamental square. The proof uses a posterior disagreement estimate and a variance limit.
+8. [The torus construction](strip.md) cuts the remaining cross into discs. The [simple boundary reduction](boundary.md) verifies the lattice input for the link probabilities. Formula (C4) reweights them by loop count and genus.
+9. [Periodic conclusion](periodic.md) reads colored quad tests from directed curves, including the case with no traversal between opposite sides, and applies the same analytic series.
+10. [Research record](log.md) gives the source checks, development and audit.
 
 This is an analytical argument for expert review. Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the research, derivation, writing and checks. Original material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Linked works retain their own licenses.

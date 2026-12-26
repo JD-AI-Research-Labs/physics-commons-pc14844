@@ -20,9 +20,9 @@ An initial approach was to approximate the thermal score by sums of local square
 
 This allows subtraction of selected pair means before summing the thermal Taylor series. Isolated pairs have their own larger hole. Nonisolated pairs can charge the loss to a third point or a boundary, leading to the directed integral in (11). The proof then separates input at criticality from control of the radius of analyticity at every real thermal value. Cyclic tile visits use the same estimates with the medial pairing retained at the contacts.
 
-Periodic boundary conditions introduce a separate critical problem. Conditioning in disjoint holes still uses finite partitions and the square estimates. A complete proof for the torus would need joint critical crossing, color and winding information. An attempted reduction by resampling overlapping discs left a difficulty with control of the induced laws at random boundary contacts. The conditional implication in the [README](README.md) is the extent of the periodic claim.
+Periodic boundary conditions introduce a separate critical problem. Conditioning in disjoint holes still uses finite partitions and the square estimates. A complete proof for the torus needed joint critical crossing, color and winding information. An attempted reduction by resampling overlapping discs left a difficulty with control of the induced laws at random boundary contacts. The [initial version](https://github.com/JD-AI-Research-Labs/physics-commons-pc14844/tree/22708931723bfb1c8a223903e730a9d693e0206a) stopped at a conditional implication. The extension below supplies that input.
 
-## Audit
+## Initial audit
 
 The proof is analytical. Reproduction consists of following equations (1)–(14), the contour and word arguments, and the two boundary comparisons. Independent agent readings included the signed projections, pair cancellation, weighted graph integral, critical reconstruction, the use of Pei at the rim, and the full-plane comparison. Revisions specify that local tests cannot jump through a wired rim, separate the physical bits from the geometric pairing, and spell out where the random-bit average is taken.
 
@@ -35,3 +35,25 @@ The final complete check after these revisions found no outstanding error within
 * The comparison to a square keeps the supercritical infinite-cluster sign consistent. The order of limits is fine mesh in fixed boxes before growing the boxes. The two planar descriptions, two rim conventions and conditional periodic statement are separated.
 
 No formal verification or independent validation of the cited preprint theorems is claimed.
+
+## 26 December 2026, periodic extension
+
+Rechecked the instructions and the PC-014844 statement and repeated the issue searches with both number formats and the thermal FK-Ising phrase. The question requires each geometry separately, including periodic identifications. The previously published files for the square, plane and local estimates remain in use. The periodic extension adds the missing critical input to the [first version](https://github.com/JD-AI-Research-Labs/physics-commons-pc14844/tree/22708931723bfb1c8a223903e730a9d693e0206a).
+
+The difficulty with direct disc resampling was matching the outer link information after many overlaps. Work on the companion [spin contours](https://github.com/JD-AI-Research-Labs/physics-commons-pc14845/tree/47c806621f3b154caae9a94ebdf5ddcdafdd1548) suggested using a noisy field to compare the laws in one large fundamental square. There is still an unresolved continuation across its cuts at this stage. Four short forced dual barriers close off the junction of the cuts. Their influence has small probability in the unconditional law. The remaining three fillings have planar link probabilities, and the actual torus identifications enter through the Euler characteristic.
+
+The principal additional source checks were as follows.
+
+* [Huang and Xia, Lemma 3.1 and Proposition 3.3](https://arxiv.org/pdf/2612.27205#page=11) give the posterior variance and local disagreement bounds. For the reference square the joint limit with the field uses [their §2.1](https://arxiv.org/pdf/2612.27205#page=7), [the continuum reconstruction](https://arxiv.org/abs/2610.02064) and the [planar FK and spin coupling](https://arxiv.org/pdf/2209.12529#page=40), as detailed in [the open chart](chart.md). [Bayraktaroglu and Izyurov, Theorem 13](https://arxiv.org/pdf/2506.11324#page=13) supplies torus spin moments at separated points.
+* [Feng, Peltola and Wu](https://arxiv.org/pdf/2205.08800#page=22) give the medial polygon and connection theorem. The exterior-neighbor convention motivated the short extra discovery at marks. A potential ambiguity about chords on the exterior of a slit led to [an independent simple-boundary reduction](boundary.md). It uses the dual-cell domain and random crossing bonds of [Izyurov, §2](https://arxiv.org/pdf/2003.08735#page=5), the access condition (4.1), and the convergence of the endpoint permutation in [Theorem 1.1 and Definition 5.7](https://arxiv.org/pdf/2003.08735#page=17). One does not need a connection theorem on arbitrary multiply connected domains.
+
+### Complete review after revision
+
+Independent agent readings covered the noisy comparison, local curve matching, record search, cap geometry, simple dual boundary, recovery of the genus and signs, and the corner test. Revisions made the access to outer corner edges explicit, added the direct dual-cell argument, separated internal electrode incidences, and described the convergence at the shifted marks. The subsequent complete analytical review found no outstanding error. It included the original estimates and their scope in the initial audit above, and the following additional checks.
+
+* The observation density comparison uses a fixed buffer. The variance lemma is applied to a spin conditional mean, allowing different subsequential joint limits before taking its projection. The local drawing test looks only at uncompleted subarcs in that chart.
+* The remaining crossing bonds of the three polygons have the law required for the reference link model. The complement of each retained set of primal sites is connected even in the lift. The two medial edges cut at an unmarked lobe leave a single forced pairing. The torus correction has factor $2^g$ and the reference weights remove exactly the loops from the separate exterior wirings.
+* Fixed separated tiles are chosen before the two cut scales. Mesh limits at fixed scales precede both error limits. The critical joint limit supplies the uncolored auxiliaries at almost every required point. The signed hole estimates for (13) use only local charts and permit arbitrary exterior partitions.
+* For winding contours one uses their inherited orientation. A witness at a quad corner is localized away from the vertex before passing to the limit. The resulting signed spanning tests and cyclic word laws determine the requested joint topology. All four boundary choices are accounted for.
+
+There is no machine checker for this card. These checks do not constitute external expert validation of the proof or its research inputs.
